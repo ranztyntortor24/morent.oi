@@ -1,0 +1,7 @@
+<?php
+return [
+    'DB_HOST' => 'your-hosting-mysql-hostname',
+    'DB_NAME' => 'your-hosting-database-name',
+    'DB_USER' => 'your-hosting-database-username',
+    'DB_PASS' => 'paste-your-new-database-password-here',
+];

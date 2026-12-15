@@ -1,0 +1,6 @@
+// Copy this file to config.js and enter your Supabase project values.
+// The publishable/anon key is intended for browser use. Never put a secret/service_role key here.
+window.MOTO_CONFIG = {
+  supabaseUrl: 'https://YOUR_PROJECT.supabase.co',
+  supabaseAnonKey: 'YOUR_SUPABASE_PUBLISHABLE_KEY'
+};

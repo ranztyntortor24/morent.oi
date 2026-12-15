@@ -1,0 +1,12 @@
+Options -Indexes
+
+# Keep database credentials, SQL exports, and example config files private.
+<FilesMatch "^(config\.(local|hosting)\.php|config\.(local|hosting)\.php\.example|motorcycle_monitoring\.sql)$">
+  Require all denied
+</FilesMatch>
+
+# Block hidden files and directories, including a deployed .git folder.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule (^|/)\. - [F]
+</IfModule>
